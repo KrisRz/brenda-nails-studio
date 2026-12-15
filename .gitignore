@@ -100,7 +100,6 @@ Thumbs.db
 *.tfstate
 *.tfstate.*
 .terraform/
-.terraform.lock.hcl
 
 # AWS
 .aws/
